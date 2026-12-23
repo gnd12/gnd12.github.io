@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jack Do - Engineering Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="prometheus-pump-style.css" />
+    
+</head>
+
+<body>
+    <nav class="compact-nav" id="static-nav">
+        <div class="nav-title"><a href="index.html">Jack Do</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="top-splash flex-col">
+            <img src="./img/prometheus-pump/splash.jpg">
+        </div>
+
+        <header class="top-header">
+            <h1 class="top-title">PROJECT PROMETHEUS - PROPELLANT PUMP</h1>
+            <h2 class="top-subtitle">BARSKE-STYLE ELECTRIC CENTRIFUGAL PUMP, DUKE AERO 2026 - 2027</h2>
+        </header>
+        
+        <div class="statement flex-col">
+            <p>I'm currently the Chief Engineer for Project Prometheus, Duke AERO's liquid rocket engine project. I also personally own the clean-sheet development of this propellant pump. <br>Duke AERO is currently one of only a handful of student rocketry teams in the world attempting to develop a pump-fed engine.</p>
+        </div>
+        <h3>Project under development...</h3>
+        <p class="disclaimer">This project is still under development, so I can't share too much details. But here are some specs & cool photos! Reach out to me at <a href="mailto:jack.do@duke.edu">jack.do@duke.edu</a> or <a href="https://www.linkedin.com/in/jack-do-8249a4279/" target="_blank">LinkedIn</a> to discuss more.<br><br>
+        Check out our project page: <a href="https://lpd.dukerocketry.com/projects/prometheus/ " target="_blank">Project Prometheus</a></p>
+        <h3>Specs</h3>
+        <ul class="disclaimer">
+            <li>Pressure rise: 250 psi (735 ft head rise)</li>
+            <li>Flow rate: 0.48 kg/s (9.7 gpm)</li>
+            <li>Fluid: Isopropyl alcohol</li>
+            <li>Exit pressure: 750 psi</li>
+            <li>Impeller style: Barske-style centrifugal (partial emission)</li>
+            <li>Volute style: concentric</li>
+            <li>Designed RPM: 30,000</li>
+            <li>Max power: 2.85 kW</li>
+        </ul>
+        <h3 class="gallery-heading">Gallery</h3>
+        <div class="gallery-section">
+            <section class="project-gallery" aria-label="Prometheus pump gallery">
+                <div class="gallery-controls">
+                    <button class="gallery-button gallery-prev" type="button" aria-label="Previous gallery image">&larr;</button>
+                    <button class="gallery-button gallery-next" type="button" aria-label="Next gallery image">&rarr;</button>
+                </div>
+                <div class="gallery-track" tabindex="0">
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/main.jpg" alt="Prometheus combustion chamber CAD assembly">
+                        <figcaption>Combustion chamber assembly</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/biprop_plots.jpg" alt="Bipropellant performance, thermal, and wall stress analysis plots">
+                        <figcaption>Plots from our in-house end-to-end analysis code, from general sizing to detailed stress and thermal analysis</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/cross-section.jpg" alt="Prometheus chamber cross-section and performance analysis plots">
+                        <figcaption>Chamber cross-section view</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/top_plate_assembly.jpg" alt="CAD rendering of the combustion chamber top plate assembly">
+                        <figcaption>Combustion chamber top plate assembly</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/flange_calculator.jpg" alt="Flange bolt preload calculator inputs and results">
+                        <figcaption>A bolted joint preload calculator I wrote to size the chamber flange</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/FEA_mesh.jpg" alt="Finite-element mesh on the Prometheus chamber model">
+                        <figcaption>Chamber body FEA mesh</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/FEA.jpg" alt="Static stress simulation of the Prometheus combustion chamber">
+                        <figcaption>FEA result on the flange</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/chamber_body_FEA.jpg" alt="Stress analysis of the Prometheus chamber body">
+                        <figcaption>FEA result on chamber body, showing high stress at the inlet manifold</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/inlet_manifold_fins.jpg" alt="Sectioned CAD view of the inlet manifold and cooling-channel fins">
+                        <figcaption>Inlet manifold with stiffening fins, also benefiting heat transfer</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/single_channel_FEA.jpg" alt="Equivalent stress simulation of a chamber cooling channel at the throat">
+                        <figcaption>Fine FEA on a single channel at the throat</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/propellant_manifold.jpg" alt="CAD view inside the propellant manifold and injector passages">
+                        <figcaption>Propellant manifold top plate design</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="./img/prometheus-chamber/pintle.jpg" alt="Sectioned CAD rendering of the pintle injector">
+                        <figcaption>Cross-section of the two-piece pintle injector, inspired by the Apollo Lunar Module Descent Engine</figcaption>
+                    </figure>
+                    
+                </div>
+            </section>
+        </div>
+    </main>
+    <section class="photo-grid-parallax">
+    </section>
+    <footer>
+        &copy; 2025 Jack Do | gnd12@duke.edu
+    </footer>
+    <script>
+        const galleryTrack = document.querySelector('.gallery-track');
+        const galleryItems = Array.from(galleryTrack.querySelectorAll('.gallery-item'));
+        const galleryPrev = document.querySelector('.gallery-prev');
+        const galleryNext = document.querySelector('.gallery-next');
+
+        const firstClone = galleryItems[0].cloneNode(true);
+        const lastClone = galleryItems[galleryItems.length - 1].cloneNode(true);
+        firstClone.setAttribute('aria-hidden', 'true');
+        lastClone.setAttribute('aria-hidden', 'true');
+        galleryTrack.prepend(lastClone);
+        galleryTrack.append(firstClone);
+        galleryItems.unshift(lastClone);
+        galleryItems.push(firstClone);
+
+        const getCenteredIndex = () => {
+            const trackCenter = galleryTrack.getBoundingClientRect().left + galleryTrack.clientWidth / 2;
+            return galleryItems.reduce((closestIndex, item, index) => {
+                const itemCenter = item.getBoundingClientRect().left + item.offsetWidth / 2;
+                const closestItem = galleryItems[closestIndex];
+                const closestCenter = closestItem.getBoundingClientRect().left + closestItem.offsetWidth / 2;
+
+                return Math.abs(itemCenter - trackCenter) < Math.abs(closestCenter - trackCenter)
+                    ? index
+                    : closestIndex;
+            }, 0);
+        };
+
+        const centerGalleryItem = (item, behavior) => {
+            const trackCenter = galleryTrack.getBoundingClientRect().left + galleryTrack.clientWidth / 2;
+            const itemCenter = item.getBoundingClientRect().left + item.offsetWidth / 2;
+            const distance = itemCenter - trackCenter;
+
+            if (behavior === 'smooth') {
+                galleryTrack.scrollBy({ left: distance, behavior });
+            } else {
+                galleryTrack.scrollLeft += distance;
+            }
+        };
+
+        const scrollGallery = (direction) => {
+            const currentIndex = getCenteredIndex();
+            const nextIndex = Math.max(0, Math.min(galleryItems.length - 1, currentIndex + direction));
+            centerGalleryItem(galleryItems[nextIndex], 'smooth');
+        };
+
+        let scrollEndTimeout;
+        galleryTrack.addEventListener('scroll', () => {
+            clearTimeout(scrollEndTimeout);
+            scrollEndTimeout = setTimeout(() => {
+                const centeredIndex = getCenteredIndex();
+
+                if (centeredIndex === 0) {
+                    centerGalleryItem(galleryItems[galleryItems.length - 2], 'auto');
+                } else if (centeredIndex === galleryItems.length - 1) {
+                    centerGalleryItem(galleryItems[1], 'auto');
+                }
+            }, 120);
+        });
+
+        requestAnimationFrame(() => centerGalleryItem(galleryItems[1], 'auto'));
+        galleryPrev.addEventListener('click', () => scrollGallery(-1));
+        galleryNext.addEventListener('click', () => scrollGallery(1));
+    </script>
+</body>

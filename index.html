@@ -41,7 +41,7 @@
     <main>
       <section class="about">
         <h2>ABOUT</h2>
-        <p>I’m a Junior at Duke University, pursuing a B.S.E in Mechanical Engineering, with an Aerospace Engineering Certificate. <br>I'm currently the Chief Engineer for <a href="https://dukerocketry.com/" target="_blank">Duke AERO</a>'s Liquid Propulsion project. My experience and interest span from propulsion, product design and manufacturing techniques to automation and control.</p>
+        <p>I’m a Junior at Duke University, pursuing a B.S.E in Mechanical Engineering, with an Aerospace Engineering Certificate. <br>I'm currently the Chief Engineer for <a href="https://dukerocketry.com/" target="_blank">Duke AERO</a>'s Liquid Propulsion project <a href="https://lpd.dukerocketry.com/" target="_blank">(LPD)</a>. I am also serving as the Manufacturing & Integration Engineer for the club. My experience and interest span from propulsion, turbomachinery, product design and manufacturing techniques to automation and control.</p>
         <p>Want to learn more? Check out my formal resume <a href="Resume.pdf" target="_blank">here</a>. <br> I'm always happy to meet new people! Connect with me on LinkedIn <a href="https://www.linkedin.com/in/jack-do-8249a4279/" target="_blank">here</a>.</p>
       </section>
 
@@ -51,22 +51,28 @@
           <div class="grid-col"></div>
           <div class="grid-col"></div>
           <div class="grid-col"></div>
-
-          <a href="headgear.html" class="project-card-link" onmouseenter="preloadAssets('headgear')">
+          
+          <a href="prometheus-chamber.html" class="project-card-link">
             <div class="project-card">
-              <div class="image-wrapper"><img src="./img/headgear/main.jpg" alt="surgical headgear">
+              <div class="image-wrapper"><img src="./img/prometheus-chamber/main.jpg" alt="prometheus chamber">
               </div>
-              <h3>SURGICAL HEADGEAR</h3>
-              <p>DUAL-CAMERA, ULTRALIGHT HEADLAMP</p>
+              <h3>COMBUSTION CHAMBER (2027)</h3>
+              <p>3D PRINTED REGENERATIVELY-COOLED ROCKET ENGINE</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>Thermal & propulsion analysis</span><span>Additive manufacturing</span>
+              </div>
             </div>
           </a>
 
-          <a href="avbay.html" class="project-card-link" onmouseenter="preloadAssets('avbay')">
+          <a href="prometheus-pump.html" class="project-card-link">
             <div class="project-card">
-              <div class="image-wrapper"><img src="./img/avbay/main.jpg" alt="avionics bay">
+              <div class="image-wrapper"><img src="./img/prometheus-pump/main.jpg" alt="prometheus pump">
               </div>
-              <h3>AVIONICS BAY</h3>
-              <p>AVIONICS SYSTEM FOR DUKE AERO'S 25-26 ROCKET</p>
+              <h3>PROPELLANT PUMP (2027)</h3>
+              <p>ELECTRIC CENTRIFUGAL PUMP FOR ROCKET ENGINE</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>Turbomachinery</span><span>ANSYS CFX</span>
+              </div>
             </div>
           </a>
 
@@ -76,14 +82,57 @@
               </div>
               <h3>CONTROL STACKUP (2026)</h3>
               <p>GNC HARDWARE FOR HIGH-POWERED ROCKET</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>Mechanism & Controls</span><span>Mechanical analysis</span><span>CNC & composite manufacturing</span>
+              </div>
             </div>
           </a>
+
+          <a href="flightstack.html" class="project-card-link">
+            <div class="project-card">
+              <div class="image-wrapper"><img src="./img/flightstack/main.jpg" alt="flight stack">
+              </div>
+              <h3>ENO FLIGHT STACK (2025)</h3>
+              <p>FLIGHT PROPULSION SYSTEM FOR BIPROPELLANT ROCKET ENGINE</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>High-pressure fluid system</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="avbay.html" class="project-card-link" onmouseenter="preloadAssets('avbay')">
+            <div class="project-card">
+              <div class="image-wrapper"><img src="./img/avbay/main.jpg" alt="avionics bay">
+              </div>
+              <h3>AVIONICS BAY</h3>
+              <p>AVIONICS SYSTEM FOR DUKE AERO'S 25-26 ROCKET</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>Electrical & mechanical integration</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="headgear.html" class="project-card-link" onmouseenter="preloadAssets('headgear')">
+            <div class="project-card">
+              <div class="image-wrapper"><img src="./img/headgear/main.jpg" alt="surgical headgear">
+              </div>
+              <h3>SURGICAL HEADGEAR</h3>
+              <p>DUAL-CAMERA, ULTRALIGHT HEADLAMP</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>Product design</span><span>Heat transfer</span><span>CNC manufacturing</span>
+              </div>
+            </div>
+          </a>
+
 
           <a href="blackbox.html" class="project-card-link" onmouseenter="preloadAssets('bbox')">
             <div class="project-card">
               <div class="image-wrapper"><img src="./img/bbox/bbox-main.jpg" alt="blackbox 25 baby"></div>
               <h3>BLACK BOX</h3>
               <p>FLIGHT TELEMETRY DATA LOGGING</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>PCB design</span><span>Mechanical analysis</span>
+              </div>
             </div>
           </a>
 
@@ -92,6 +141,9 @@
               <div class="image-wrapper"><img src="./img/canard/canard-main.jpg" alt="Canards!"></div>
               <h3>CANARD SYSTEM (2025)</h3>
               <p>ROCKET AERODYNAMIC ROLL CONTROL</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>Aerodynamics</span><span>Control systems</span>
+              </div>
             </div>
           </a>
 
@@ -100,8 +152,11 @@
             <div class="project-card">
               <div class="image-wrapper"><img src="./img/propulsion/propulsion-main.jpg" alt="propulsion 25">
               </div>
-              <h3>2025 PROPULSION</h3>
-              <p>REALLY BIG ROCKET MOTOR</p>
+              <h3>2024-2025 PROPULSION</h3>
+              <p>REALLY BIG SOLID ROCKET MOTOR</p>
+              <div class="project-tags" aria-label="Project topics">
+                <span>Manufacturing</span><span>Test engineering</span>
+              </div>
             </div>
           </a>
 
@@ -110,15 +165,9 @@
               <div class="image-wrapper"><img src="./img/finsight/finsight-main.png" alt="FINsight 25"></div>
               <h3>FINSIGHT V2</h3>
               <p>FIN FLUTTER MEASUREMENT SYSTEM</p>
-            </div>
-          </a>
-
-          <a href="flightstack.html" class="project-card-link">
-            <div class="project-card">
-              <div class="image-wrapper"><img src="./img/flightstack/main.jpg" alt="flight stack">
+              <div class="project-tags" aria-label="Project topics">
+                <span>Vibration analysis</span><span>Embedded sensors</span><span>Integration</span>
               </div>
-              <h3>ENO FLIGHT STACK</h3>
-              <p>FLIGHT PROPULSION SYSTEM FOR BIPROPELLANT ROCKET ENGINE</p>
             </div>
           </a>
           

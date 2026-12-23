@@ -233,7 +233,7 @@ h2 {
     font-size: 1.7rem;
     letter-spacing: 0.1rem;
     margin: 0.5rem auto;
-    margin-bottom: 0rem;
+    margin-bottom: .3rem;
     margin-left: 1rem;
 }
 
@@ -244,6 +244,24 @@ h2 {
     line-height: 1.5rem;
     letter-spacing: 0.05rem;
     margin: 0 1rem 0.5rem 1rem;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0 1rem .5rem;
+}
+
+.project-tags span {
+    background-color: #e8e8e8;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 999px;
+    padding: 0.2rem 0.55rem;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    letter-spacing: 0.03rem;
+    white-space: nowrap;
 }
 
 .project-card-link {
